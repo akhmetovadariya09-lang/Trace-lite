@@ -1,0 +1,9 @@
+{
+  "name": "trace-lite",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Мониторинг банковских переводов. React загружается с cdnjs, сборка не нужна.",
+  "scripts": {
+    "start": "npx --yes serve@14.2.4 ."
+  }
+}
